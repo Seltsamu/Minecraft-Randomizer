@@ -1,0 +1,10 @@
+﻿name: PaperPlugin
+version: 1.0
+main: de.samuel.paperplugin.PaperPlugin
+api-version: 1.21
+author: Samuel
+description: Randomizer Test
+commands:
+  timer:
+    description: Controls the timer
+    usage: /timer <start|reset|stop>
